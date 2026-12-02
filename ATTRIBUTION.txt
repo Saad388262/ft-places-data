@@ -1,0 +1,3 @@
+Place data © GeoNames (https://www.geonames.org/), licensed under CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/). Derived index: names folded for search,
+filtered to populated places, alternate names selected, coordinates rounded to 4 decimals.
